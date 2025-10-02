@@ -1,0 +1,89 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    min-height: 100vh;
+}
+
+.background-container{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.background-light,
+.background-dark{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transition: opacity 1s ease-in-out;
+}
+
+.background-light {
+    background: linear-gradient(45deg, #00d2ff, #3a7bd5);
+    opacity: 1;
+}
+
+.background-dark{
+    background: linear-gradient(45deg, #1a2a6c, #b21f1f, #fdbb2d);
+    opacity: 0;
+}
+
+.toggle-container{
+    position: relative;
+    width: 150px;
+    height: 60px;
+    background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.toggle{
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    width: 50px;
+    height: 50px;
+    background-color: #fff;
+    border-radius: 50%;
+    transition: transform 0.5s ease-in-out;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.emoji-sol,
+.emoji-luna{
+    font-size: 24px;
+}
+
+.emoji-luna {
+    display: none;
+}
+
+.dark-mode .background-light{
+    opacity: 0;
+}
+
+.dark-mode .background-dark{
+    opacity: 1;
+}
+
+.dark-mode .toggle{
+    transform: translateX(90px);
+}
+
+.dark-mode .emoji-sol {
+    display: none;
+}
+
+.dark-mode .emoji-luna {
+    display: block;
+}
